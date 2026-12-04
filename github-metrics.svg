@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="2512" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="2989" class="">
     <defs>
         <style/>
     </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}.gauge text,h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field.wrap,.row{flex-wrap:wrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.row{display:flex}.row section{flex:1 1 0}.column,footer{display:flex;flex-direction:column}.column{align-items:center}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}#metrics-end,.fill-width{width:100%}.margin-bottom{margin-bottom:16px}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.label{background-color:#58a6ff30;color:#0366d6;padding:0 10px;font-weight:500;line-height:22px;margin:2px 5px;white-space:nowrap;border-radius:32px;font-size:12px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;justify-content:flex-end;padding:0 4px}.categories,.category{display:flex;align-items:center}.categories{justify-content:space-around;margin-top:4px}.category{flex-direction:column;flex:1 1 0}.gauge{stroke-linecap:round;fill:none}.gauge.high{color:#18b663}.gauge-arc,.gauge-base{stroke:currentColor;stroke-width:10}.gauge-base{stroke-opacity:.2}.gauge-arc{fill:none;stroke-dashoffset:0;animation-delay:250ms;animation:animation-gauge 1s ease forwards}.gauge text{font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}.gauge .title{font-size:18px;color:#777}.audits{margin-top:8px}.audit.text{min-width:42px}.audit svg{margin:0}.audit.high{fill:#18b663}.post{align-items:flex-start}.post .infos{display:flex;margin-bottom:4px}.post .infos .left{flex-shrink:0;font-size:12px;color:#666;width:72px;padding-top:1px;text-align:center}.post .infos .right{width:376px;padding-left:4px}.post .infos .description,.post .infos .title{font-size:14px;white-space:normal;overflow:hidden;text-overflow:ellipsis;max-height:38px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.post .infos .description{margin-top:3px;font-size:12px;max-height:48px;color:#666;-webkit-line-clamp:3}.topics{display:flex;flex-wrap:wrap}.topics img{border-radius:5px;margin:4px}.chart{padding:0 8px}.chart-bars{display:flex;justify-content:space-between;align-items:flex-end;width:100%;margin:8px 0 4px;flex-grow:1;min-height:70px}.chart-bars .entry,.repository{display:flex;flex-direction:column}.chart-bars .entry{flex-grow:1;align-items:center;font-size:10px;color:#666}.chart-bars .entry .value{font-size:6px}.chart-bars .bar{width:7px;background-color:var(--color-calendar-graph-day-bg);border:1px solid var(--color-calendar-graph-day-border);border-radius:5px}.chart-bars .entry .bottom{margin-bottom:-1rem;line-height:1rem}.repository{width:100%;margin:6px 0}.repository .name{display:flex;align-items:center;justify-content:space-between;width:440px}.repository .name span:first-child{color:#58a6ff}.repository .name span:last-child{color:#666;font-size:10px}.repository .description{display:block;width:440px;white-space:normal}.repository .description,.repository .infos{color:#666;margin-left:38px;font-size:13px}.repository .infos&gt;div{display:flex;align-items:center;margin-right:16px}.repository .infos svg{margin:0 4px 0 0}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.added{color:#3fb950}.introduction{white-space:normal;margin:0 13px 2px}.rss{align-items:flex-start}.rss .infos{margin-bottom:3px}.rss .infos .date{font-size:10px;color:#666}code,span.code{background-color:#7777771f;padding:1px 5px;font-size:80%;border-radius:6px;color:#777;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}code{display:inline-block}span.code{margin:0 4px -3px}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}.gauge text,h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field.wrap,.row{flex-wrap:wrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.row{display:flex}.row section{flex:1 1 0}.column,footer{display:flex;flex-direction:column}.column{align-items:center}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}#metrics-end,.fill-width{width:100%}.margin-bottom{margin-bottom:16px}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.label{background-color:#58a6ff30;color:#0366d6;padding:0 10px;font-weight:500;line-height:22px;margin:2px 5px;white-space:nowrap;border-radius:32px;font-size:12px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;justify-content:flex-end;padding:0 4px}.categories,.category{display:flex;align-items:center}.categories{justify-content:space-around;margin-top:4px}.category{flex-direction:column;flex:1 1 0}.gauge{stroke-linecap:round;fill:none}.gauge.high{color:#18b663}.gauge-arc,.gauge-base{stroke:currentColor;stroke-width:10}.gauge-base{stroke-opacity:.2}.gauge-arc{fill:none;stroke-dashoffset:0;animation-delay:250ms;animation:animation-gauge 1s ease forwards}.gauge text{font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}.gauge .title{font-size:18px;color:#777}.audits{margin-top:8px}.audit.text{min-width:42px}.audit svg{margin:0}.audit.high{fill:#18b663}.screenshot{width:452px;height:315px;margin:8px 14px 4px;border-radius:5px}.post{align-items:flex-start}.post .infos{display:flex;margin-bottom:4px}.post .infos .left{flex-shrink:0;font-size:12px;color:#666;width:72px;padding-top:1px;text-align:center}.post .infos .right{width:376px;padding-left:4px}.post .infos .description,.post .infos .title{font-size:14px;white-space:normal;overflow:hidden;text-overflow:ellipsis;max-height:38px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.post .infos .description{margin-top:3px;font-size:12px;max-height:48px;color:#666;-webkit-line-clamp:3}.topics{display:flex;flex-wrap:wrap}.topics img{border-radius:5px;margin:4px}.chart{padding:0 8px}.chart-bars{display:flex;justify-content:space-between;align-items:flex-end;width:100%;margin:8px 0 4px;flex-grow:1;min-height:70px}.chart-bars .entry,.repository{display:flex;flex-direction:column}.chart-bars .entry{flex-grow:1;align-items:center;font-size:10px;color:#666}.chart-bars .entry .value{font-size:6px}.chart-bars .bar{width:7px;background-color:var(--color-calendar-graph-day-bg);border:1px solid var(--color-calendar-graph-day-border);border-radius:5px}.chart-bars .entry .bottom{margin-bottom:-1rem;line-height:1rem}.repository{width:100%;margin:6px 0}.repository .name{display:flex;align-items:center;justify-content:space-between;width:440px}.repository .name span:first-child{color:#58a6ff}.repository .name span:last-child{color:#666;font-size:10px}.repository .description{display:block;width:440px;white-space:normal}.repository .description,.repository .infos{color:#666;margin-left:38px;font-size:13px}.repository .infos&gt;div{display:flex;align-items:center;margin-right:16px}.repository .infos svg{margin:0 4px 0 0}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.added{color:#3fb950}.introduction{white-space:normal;margin:0 13px 2px}.rss{align-items:flex-start}.rss .infos{margin-bottom:3px}.rss .infos .date{font-size:10px;color:#666}code,span.code{background-color:#7777771f;padding:1px 5px;font-size:80%;border-radius:6px;color:#777;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}code{display:inline-block}span.code{margin:0 4px -3px}.autosize{width:auto;height:auto}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
@@ -30,19 +30,19 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </svg>
@@ -340,8 +340,8 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                         <div class="category column">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge high">
                                 <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="329 329"/>
-                                <text x="60" y="60" dominant-baseline="central">100</text>
+                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="305.97 329"/>
+                                <text x="60" y="60" dominant-baseline="central">93</text>
                             </svg>
                             <span class="title">Performance</span>
                         </div>
@@ -395,13 +395,13 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                 </section>
                 <section>
                     <div class="field">
-                        <div class="audit text">0.25 s</div>
+                        <div class="audit text">0.22 s</div>
                         <svg xmlns="http://www.w3.org/2000/svg" class="audit high" viewBox="0 0 16 16" width="16" height="16">
                             <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM0 8a8 8 0 1116 0A8 8 0 010 8zm11.78-1.72a.75.75 0 00-1.06-1.06L6.75 9.19 5.28 7.72a.75.75 0 00-1.06 1.06l2 2a.75.75 0 001.06 0l4.5-4.5z"/>
                         </svg>
                     </div>
                     <div class="field">
-                        <div class="audit text">0.41 s</div>
+                        <div class="audit text">0.47 s</div>
                         <svg xmlns="http://www.w3.org/2000/svg" class="audit high" viewBox="0 0 16 16" width="16" height="16">
                             <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM0 8a8 8 0 1116 0A8 8 0 010 8zm11.78-1.72a.75.75 0 00-1.06-1.06L6.75 9.19 5.28 7.72a.75.75 0 00-1.06 1.06l2 2a.75.75 0 001.06 0l4.5-4.5z"/>
                         </svg>
@@ -437,13 +437,13 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                 </section>
                 <section>
                     <div class="field">
-                        <div class="audit text">0.25 s</div>
+                        <div class="audit text">0.22 s</div>
                         <svg xmlns="http://www.w3.org/2000/svg" class="audit high" viewBox="0 0 16 16" width="16" height="16">
                             <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM0 8a8 8 0 1116 0A8 8 0 010 8zm11.78-1.72a.75.75 0 00-1.06-1.06L6.75 9.19 5.28 7.72a.75.75 0 00-1.06 1.06l2 2a.75.75 0 001.06 0l4.5-4.5z"/>
                         </svg>
                     </div>
                     <div class="field">
-                        <div class="audit text">0.41 s</div>
+                        <div class="audit text">0.47 s</div>
                         <svg xmlns="http://www.w3.org/2000/svg" class="audit high" viewBox="0 0 16 16" width="16" height="16">
                             <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM0 8a8 8 0 1116 0A8 8 0 010 8zm11.78-1.72a.75.75 0 00-1.06-1.06L6.75 9.19 5.28 7.72a.75.75 0 00-1.06 1.06l2 2a.75.75 0 001.06 0l4.5-4.5z"/>
                         </svg>
@@ -607,8 +607,8 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">NSA advises immediate transition to post-quantum cryptography</div>
-                                <div class="date">2 Dec 2026</div>
+                                <div class="title">Keeping HTTPS Connections Safe in Chrome</div>
+                                <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -616,8 +616,8 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Anatomy of an AI Kill Chain</div>
-                                <div class="date">3 Dec 2026</div>
+                                <div class="title">Memtest86 v9.10 adds NUMA support for multi-socket servers</div>
+                                <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -625,8 +625,8 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</div>
-                                <div class="date">3 Dec 2026</div>
+                                <div class="title">I quit big tech to build with AI</div>
+                                <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -634,7 +634,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">What to Make of the NSA Advisory</div>
+                                <div class="title">How far behind are open-weight models?</div>
                                 <div class="date">3 Dec 2026</div>
                             </div>
                         </div>
@@ -660,12 +660,6 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                         </h3>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.788 2.788 0 01-1.436-.874A3.21 3.21 0 003 10c0 2.53 2.164 4.5 4.998 4.5zM9.533.753C9.496.34 9.16.009 8.77.146 7.035.75 4.34 3.187 5.997 6.5c.344.689.285 1.218.003 1.5-.419.419-1.54.487-2.04-.832-.173-.454-.659-.762-1.035-.454C2.036 7.44 1.5 8.702 1.5 10c0 3.512 2.998 6 6.498 6s6.5-2.5 6.5-6c0-2.137-1.128-3.26-2.312-4.438-1.19-1.184-2.436-2.425-2.653-4.81z"/>
-                            </svg>
-                            Current streak 1 day
-                        </div>
-                        <div class="field">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M8.5.75a.75.75 0 00-1.5 0v5.19L4.391 3.33a.75.75 0 10-1.06 1.061L5.939 7H.75a.75.75 0 000 1.5h5.19l-2.61 2.609a.75.75 0 101.061 1.06L7 9.561v5.189a.75.75 0 001.5 0V9.56l2.609 2.61a.75.75 0 101.06-1.061L9.561 8.5h5.189a.75.75 0 000-1.5H9.56l2.61-2.609a.75.75 0 00-1.061-1.06L8.5 5.939V.75z"/>
                             </svg>
                             Best streak 14 days
@@ -686,7 +680,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~3.56
+                            Average per day at ~3.65
                         </div>
                     </section>
                 </div>
@@ -707,43 +701,6 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                     </filter>
                     <g transform="scale(4) translate(12, 0)">
                         <g transform="translate(0, 0)">
-                            <g transform="translate(0, 5.2)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8 0,1.8 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8 1.7,2.8 z"/>
-                            </g>
-                            <g transform="translate(-1.7, 7)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-3.4, 8)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-5.1, 9)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-6.8, 10)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-8.5, 11)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-10.2, 12)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                        </g>
-                        <g transform="translate(1.7, 1)">
                             <g transform="translate(0, 3.8666666666666663)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.133333333333333 0,3.1333333333333333 z"/>
@@ -780,7 +737,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.2666666666666666 1.7,2.2666666666666666 z"/>
                             </g>
                         </g>
-                        <g transform="translate(3.4, 2)">
+                        <g transform="translate(1.7, 1)">
                             <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
@@ -817,7 +774,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6666666666666665 1.7,2.6666666666666665 z"/>
                             </g>
                         </g>
-                        <g transform="translate(5.1, 3)">
+                        <g transform="translate(3.4, 2)">
                             <g transform="translate(0, 5.866666666666666)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.1333333333333333 0,1.1333333333333333 z"/>
@@ -854,7 +811,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8 1.7,2.8 z"/>
                             </g>
                         </g>
-                        <g transform="translate(6.8, 4)">
+                        <g transform="translate(5.1, 3)">
                             <g transform="translate(0, 5.6)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
@@ -891,7 +848,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                         </g>
-                        <g transform="translate(8.5, 5)">
+                        <g transform="translate(6.8, 4)">
                             <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
@@ -928,7 +885,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                         </g>
-                        <g transform="translate(10.2, 6)">
+                        <g transform="translate(8.5, 5)">
                             <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
@@ -965,7 +922,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6666666666666665 1.7,2.6666666666666665 z"/>
                             </g>
                         </g>
-                        <g transform="translate(11.9, 7)">
+                        <g transform="translate(10.2, 6)">
                             <g transform="translate(0, 3.5999999999999996)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.4 0,3.4000000000000004 z"/>
@@ -1002,7 +959,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1333333333333333 1.7,2.1333333333333333 z"/>
                             </g>
                         </g>
-                        <g transform="translate(13.6, 8)">
+                        <g transform="translate(11.9, 7)">
                             <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
@@ -1019,9 +976,46 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-5.1, 8.6)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(13.6, 8)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-6.8, 10)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1050,43 +1044,6 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
-                            <g transform="translate(-3.4, 8)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-5.1, 9)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-6.8, 10)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-8.5, 11)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-10.2, 12)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                        </g>
-                        <g transform="translate(17, 10)">
-                            <g transform="translate(0, 6)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-1.7, 7)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
                             <g transform="translate(-3.4, 7.866666666666666)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.1333333333333333 0,1.1333333333333333 z"/>
@@ -1098,14 +1055,14 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-6.8, 8.8)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.2 0,2.2 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.2 1.7,3.2 z"/>
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.2 0,2.2 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.2 1.7,3.2 z"/>
                             </g>
                             <g transform="translate(-8.5, 10.466666666666667)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.533333333333333 0,1.5333333333333332 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5333333333333332 1.7,2.533333333333333 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.533333333333333 0,1.5333333333333332 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5333333333333332 1.7,2.533333333333333 z"/>
                             </g>
                             <g transform="translate(-10.2, 11.866666666666667)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1113,26 +1070,26 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1333333333333333 1.7,2.1333333333333333 z"/>
                             </g>
                         </g>
-                        <g transform="translate(18.7, 11)">
+                        <g transform="translate(17, 10)">
                             <g transform="translate(0, 5.6)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
                             </g>
                             <g transform="translate(-1.7, 6.466666666666667)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.533333333333333 0,1.5333333333333332 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5333333333333332 1.7,2.533333333333333 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.533333333333333 0,1.5333333333333332 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5333333333333332 1.7,2.533333333333333 z"/>
                             </g>
                             <g transform="translate(-3.4, 7.6)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
                             </g>
                             <g transform="translate(-5.1, 8.6)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
                             </g>
                             <g transform="translate(-6.8, 9.866666666666667)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1150,26 +1107,26 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1333333333333333 1.7,2.1333333333333333 z"/>
                             </g>
                         </g>
-                        <g transform="translate(20.4, 12)">
+                        <g transform="translate(18.7, 11)">
                             <g transform="translate(0, 4.266666666666667)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.7333333333333334 0,2.7333333333333334 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7333333333333334 1.7,3.7333333333333334 z"/>
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.7333333333333334 0,2.7333333333333334 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7333333333333334 1.7,3.7333333333333334 z"/>
                             </g>
                             <g transform="translate(-1.7, 6.333333333333333)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6666666666666665 0,1.6666666666666665 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6666666666666665 1.7,2.6666666666666665 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6666666666666665 0,1.6666666666666665 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6666666666666665 1.7,2.6666666666666665 z"/>
                             </g>
                             <g transform="translate(-3.4, 7.333333333333333)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6666666666666665 0,1.6666666666666665 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6666666666666665 1.7,2.6666666666666665 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6666666666666665 0,1.6666666666666665 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6666666666666665 1.7,2.6666666666666665 z"/>
                             </g>
                             <g transform="translate(-5.1, 8.466666666666667)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.533333333333333 0,1.5333333333333332 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5333333333333332 1.7,2.533333333333333 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.533333333333333 0,1.5333333333333332 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5333333333333332 1.7,2.533333333333333 z"/>
                             </g>
                             <g transform="translate(-6.8, 10)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1187,7 +1144,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.2666666666666666 1.7,2.2666666666666666 z"/>
                             </g>
                         </g>
-                        <g transform="translate(22.099999999999998, 13)">
+                        <g transform="translate(20.4, 12)">
                             <g transform="translate(0, 5.733333333333333)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.2666666666666666 0,1.2666666666666666 z"/>
@@ -1224,7 +1181,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7333333333333334 1.7,3.7333333333333334 z"/>
                             </g>
                         </g>
-                        <g transform="translate(23.8, 14)">
+                        <g transform="translate(22.099999999999998, 13)">
                             <g transform="translate(0, 3.4666666666666663)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.533333333333333 0,3.533333333333333 z"/>
@@ -1261,7 +1218,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7333333333333334 1.7,3.7333333333333334 z"/>
                             </g>
                         </g>
-                        <g transform="translate(25.5, 15)">
+                        <g transform="translate(23.8, 14)">
                             <g transform="translate(0, 5.2)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8 0,1.8 z"/>
@@ -1298,11 +1255,11 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.333333333333334 1.7,5.333333333333334 z"/>
                             </g>
                         </g>
-                        <g transform="translate(27.2, 16)">
+                        <g transform="translate(25.5, 15)">
                             <g transform="translate(0, 3.7333333333333334)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.266666666666667 0,3.2666666666666666 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.2666666666666666 1.7,4.266666666666667 z"/>
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.266666666666667 0,3.2666666666666666 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.2666666666666666 1.7,4.266666666666667 z"/>
                             </g>
                             <g transform="translate(-1.7, 5.933333333333334)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1315,9 +1272,9 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5333333333333332 1.7,2.533333333333333 z"/>
                             </g>
                             <g transform="translate(-5.1, 8.2)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8 0,1.8 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8 1.7,2.8 z"/>
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8 0,1.8 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8 1.7,2.8 z"/>
                             </g>
                             <g transform="translate(-6.8, 10)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1335,11 +1292,48 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.9333333333333333 1.7,2.9333333333333336 z"/>
                             </g>
                         </g>
-                        <g transform="translate(28.9, 17)">
+                        <g transform="translate(27.2, 16)">
                             <g transform="translate(0, 4.666666666666667)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.333333333333333 0,2.333333333333333 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.333333333333333 1.7,3.333333333333333 z"/>
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.333333333333333 0,2.333333333333333 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.333333333333333 1.7,3.333333333333333 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(28.9, 17)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-1.7, 7)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1393,10 +1387,47 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
-                            <g transform="translate(-6.8, 10)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            <g transform="translate(-6.8, 8.533333333333333)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.466666666666667 0,2.466666666666667 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.466666666666667 1.7,3.466666666666667 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 10.6)">
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 10.933333333333334)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.0666666666666664 0,2.0666666666666664 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.0666666666666664 1.7,3.0666666666666664 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(32.3, 19)">
+                            <g transform="translate(0, 4.800000000000001)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.2 0,2.2 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.2 1.7,3.2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 5.933333333333334)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.0666666666666664 0,2.0666666666666664 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.0666666666666664 1.7,3.0666666666666664 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 6.533333333333333)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.466666666666667 0,2.466666666666667 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.466666666666667 1.7,3.466666666666667 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 8.066666666666666)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.9333333333333336 0,1.9333333333333333 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.9333333333333333 1.7,2.9333333333333336 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 9.2)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8 0,1.8 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8 1.7,2.8 z"/>
                             </g>
                             <g transform="translate(-8.5, 11)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1409,7 +1440,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                         </g>
-                        <g transform="translate(32.3, 19)">
+                        <g transform="translate(34, 20)">
                             <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
@@ -1429,43 +1460,6 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-6.8, 8.533333333333333)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.466666666666667 0,2.466666666666667 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.466666666666667 1.7,3.466666666666667 z"/>
-                            </g>
-                            <g transform="translate(-8.5, 10.6)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
-                            </g>
-                            <g transform="translate(-10.2, 10.933333333333334)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.0666666666666664 0,2.0666666666666664 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.0666666666666664 1.7,3.0666666666666664 z"/>
-                            </g>
-                        </g>
-                        <g transform="translate(34, 20)">
-                            <g transform="translate(0, 4.800000000000001)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.2 0,2.2 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.2 1.7,3.2 z"/>
-                            </g>
-                            <g transform="translate(-1.7, 5.933333333333334)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.0666666666666664 0,2.0666666666666664 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.0666666666666664 1.7,3.0666666666666664 z"/>
-                            </g>
-                            <g transform="translate(-3.4, 6.533333333333333)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.466666666666667 0,2.466666666666667 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.466666666666667 1.7,3.466666666666667 z"/>
-                            </g>
-                            <g transform="translate(-5.1, 8.066666666666666)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.9333333333333336 0,1.9333333333333333 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.9333333333333333 1.7,2.9333333333333336 z"/>
                             </g>
                             <g transform="translate(-6.8, 9.2)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1484,43 +1478,6 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                             </g>
                         </g>
                         <g transform="translate(35.699999999999996, 21)">
-                            <g transform="translate(0, 6)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-1.7, 7)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-3.4, 8)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-5.1, 9)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-6.8, 9.2)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8 0,1.8 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8 1.7,2.8 z"/>
-                            </g>
-                            <g transform="translate(-8.5, 11)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-10.2, 12)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                        </g>
-                        <g transform="translate(37.4, 22)">
                             <g transform="translate(0, 4.133333333333333)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.8666666666666667 0,2.8666666666666667 z"/>
@@ -1557,7 +1514,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                         </g>
-                        <g transform="translate(39.1, 23)">
+                        <g transform="translate(37.4, 22)">
                             <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
@@ -1594,16 +1551,16 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
                             </g>
                         </g>
-                        <g transform="translate(40.8, 24)">
+                        <g transform="translate(39.1, 23)">
                             <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-1.7, 6.2)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8 0,1.8 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8 1.7,2.8 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8 0,1.8 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8 1.7,2.8 z"/>
                             </g>
                             <g transform="translate(-3.4, 8)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1611,9 +1568,9 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-5.1, 8.333333333333332)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6666666666666665 0,1.6666666666666665 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6666666666666665 1.7,2.6666666666666665 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6666666666666665 0,1.6666666666666665 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6666666666666665 1.7,2.6666666666666665 z"/>
                             </g>
                             <g transform="translate(-6.8, 10)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1621,9 +1578,46 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-8.5, 10.6)">
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
+                        <g transform="translate(40.8, 24)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 9.866666666666667)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.1333333333333333 0,1.1333333333333333 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1333333333333333 1.7,2.1333333333333333 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 10.6)">
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
                             </g>
                             <g transform="translate(-10.2, 12)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1647,47 +1641,15 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
-                            <g transform="translate(-5.1, 9)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-6.8, 9.866666666666667)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.1333333333333333 0,1.1333333333333333 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1333333333333333 1.7,2.1333333333333333 z"/>
-                            </g>
-                            <g transform="translate(-8.5, 10.6)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4 0,1.4 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4 1.7,2.4 z"/>
-                            </g>
-                            <g transform="translate(-10.2, 12)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                        </g>
-                        <g transform="translate(44.199999999999996, 26)">
-                            <g transform="translate(0, 6)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-1.7, 7)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-3.4, 8)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
                             <g transform="translate(-5.1, 8.866666666666667)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.1333333333333333 0,1.1333333333333333 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1333333333333333 1.7,2.1333333333333333 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.1333333333333333 0,1.1333333333333333 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1333333333333333 1.7,2.1333333333333333 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                         </g>
                     </g>
@@ -1710,7 +1672,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                     </svg>
                                     <div class="name">
                                         <span>guysoft/opencode-termux</span>
-                                        <span>starred 5 days ago</span>
+                                        <span>starred 6 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">OpenCode AI coding assistant for Android/Termux - cross-compiled Bun + WebKit/JSC for aarch64</div>
@@ -1731,7 +1693,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                                         </svg>
-                                        336
+                                        337
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1763,7 +1725,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                     </svg>
                                     <div class="name">
                                         <span>KTBsomen/nitrox</span>
-                                        <span>starred 8 days ago</span>
+                                        <span>starred 9 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">A fast, minimalist web framework for Rust inspired by ExpressJS</div>
@@ -1816,7 +1778,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                     </svg>
                                     <div class="name">
                                         <span>wardenenv/warden</span>
-                                        <span>starred 17 days ago</span>
+                                        <span>starred 18 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Warden is a CLI utility for orchestrating Docker based developer environments</div>
@@ -1869,7 +1831,7 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                     </svg>
                                     <div class="name">
                                         <span>ChaoyiHuang/sandswap</span>
-                                        <span>starred 17 days ago</span>
+                                        <span>starred 18 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">ultra efficient sandboxes for AI agents - compute-disk decoupled AI agent sandbox, 183x tinyVM reuse/sec, ~2.3 ms cold, ~0.96 ms warm. ~ 6ms agent tinyVM rotation ~6ms, cuts agent execution costs by 50x–100x..</div>
@@ -1903,13 +1865,13 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                             <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                             <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                                         </svg>
-                                        47
+                                        48
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                         </svg>
-                                        46
+                                        47
                                     </div>
                                 </div>
                             </section>
@@ -1931,13 +1893,8 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                20
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 21
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -1999,6 +1956,11 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <span class="value"></span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 3
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                4
                             </div>
                         </div>
                     </section>
@@ -2008,13 +1970,8 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
-                                20
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 21
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -2076,6 +2033,11 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 3
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
+                                4
                             </div>
                         </div>
                     </section>
@@ -2135,22 +2097,17 @@ emscripten  • wasm • Python • GoLang • Deno • Devops • Open Source �
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M15 3H7c0-.55-.45-1-1-1H2c-.55 0-1 .45-1 1-.55 0-1 .45-1 1v9c0 .55.45 1 1 1h14c.55 0 1-.45 1-1V4c0-.55-.45-1-1-1zM6 5H2V4h4v1zm4.5 7C8.56 12 7 10.44 7 8.5S8.56 5 10.5 5 14 6.56 14 8.5 12.44 12 10.5 12zM13 8.5c0 1.38-1.13 2.5-2.5 2.5S8 9.87 8 8.5 9.13 6 10.5 6 13 7.13 13 8.5z"/>
                     </svg>
-                    Screenshot error
+                    Screenshot
                 </h2>
                 <div class="row">
                     <section class="row center">
-                        <div class="field error">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M2.343 13.657A8 8 0 1113.657 2.343 8 8 0 012.343 13.657zM6.03 4.97a.75.75 0 00-1.06 1.06L6.94 8 4.97 9.97a.75.75 0 101.06 1.06L8 9.06l1.97 1.97a.75.75 0 101.06-1.06L9.06 8l1.97-1.97a.75.75 0 10-1.06-1.06L8 6.94 6.03 4.97z"/>
-                            </svg>
-                            Unexpected error
-                        </div>
+                        <img class="screenshot autosize" src="data:image/png;base64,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yUlTi6enPltG6IcendCa8OTTrdlzi+LmW24rnpg4qZg05Zni+htvLiZNnqIgS44RABbmwBifKcppp51WnHzyya3TTjuttccee5TPIg888MDWZZddVpx33rnFKaf8uHXppZdqevGzn/2spe9OnDixOPHEE4vzzjuvUNHt3XffreeXc5WGApiCWcyRnnTSScVee+3V0vPNv//97wq0xbhxY4tLL720nOess84qA+Dxxx/fOvXUU8sgdOyxx7bOPPNMTZt70UUXFaeffvpcrY/SOfzww1rnnHNO67zzzmspgIZKR687KCqYitZrzJgxeubaGjNmTGvGjBmts846q7XtttsURx55ZOuEE05oHXzwwdrm4qCDDmptuummrauuurI1atUvtg48YN+5p/3klNZVV15RZmM33mjD1jZbb1k8MeGxYrnlli12323XlqZnzrw8/v77FTxjA3/aMQLAwhoYY4C4/PLLi3XWWUc5ttZ+++1X/OpXFytotG655Zbi4osvUiWe1sSJE1sKFr/73e96yzdPOeUUBaxCnykQKrgqyJ1wwvFlQJVf//rXrYMOGtdSQNN63X///YWCjXKJ1113XZnWz3/+s+LOO/9VnHHGGWXA+/nPf946/PDDCwXC3/3udy8rJ3riiSe+fNhhh7UUoPbbb7/WNdf8Wbm91rXXXvuGA2O8IbjkkkvKwPjXv/61/P/oo48ut2WHHXZQjrR1+eWXt9Zff/0yJzx27NiWcs7aJ3vttdfcRx55pPWLX/yi2GKLLVq33npL8b3vfa+18847tf72t78Vm2yyydwTT/xRmSseOXJkmYtWqS+BEQAW4DNG5ejqz8r0vwKlig/1jLFepDh16tTWbbfdVgYpFXNef/0Nrccee6z11FNPFY888khx3333Fc8991yZw/r3v/9dzqe0zjjjjOLGG29UOmWOUvMrIKsIVN8TFZcq8CigKFepoPTAAw8WV1/9x5bSFBW9xmU98cTjyqmquLQsUn300UcVlIuHHnqopQBzww03tO6881+tCRMmlMtScae2781UwtEzRlVK0ndVPKz32h+qrBSeQZZFqkpf/0+bNq183jh9+ovl9r/44ovlvPpuTE/FsdpG/a/p2i7t8znhgSY5RgBYAIHxsMMOK+69957ygqznY7qg638FIgUbFWPGSiuxEooqmeh9rCATg2msoKIAp+eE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" height="1280" width="1280" alt="" />
                     </section>
                 </div>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 3 Dec 2026, 15:30:29 (timezone Asia/Calcutta) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 4 Dec 2026, 12:37:08 (timezone Asia/Calcutta) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
